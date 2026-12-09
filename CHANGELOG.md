@@ -2,6 +2,11 @@
 
 All notable changes to the Dabia2013 family are recorded here, the most recent first. The entry "2026-11: family repository" records the creation of this repository. The sections after it hold the changelogs that the 2 variants had in the main MAMUT-routing repository. They keep every entry, fact, date, count and commit reference, with the wording edited for style and the headings moved 2 levels down.
 
+## 2026-12-09. Improved n=100 Duration records
+
+- Florian Rascoussier improved the total route duration of TDVRPTW R112 from 17,661.248 to 17,642.256 on 10 routes and RC108 from 19,175.261 to 19,174.578 on 11 routes. Both are feasible incumbents from time-limited runs of [Kayros 2.0.0.dev0](https://github.com/0nyr/kayros/commit/0b623727fcd35078e89f6d819735eb4e432352c3). No optimality claim is made.
+- The native and Python Fraction evaluators agreed on exact costs and minimizing departure times. Replaying the same routes without time windows did not improve either TDVRP incumbent. [Verification record](contributions/2026-12-09-n100-duration.json).
+
 ## 2026-11-26. Improved Duration records
 
 - Florian Rascoussier improved the total route duration for 10 TDVRPTW instances with Kayros 2.0.0.dev0. [Kayros development revision `dba5688`](https://github.com/0nyr/kayros/commit/dba56886167c854d2ae36b627128d6d419f811f4)
