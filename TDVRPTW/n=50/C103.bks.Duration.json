@@ -90,7 +90,18 @@
             "manifest_sha256": "87b53289392e157d7e1f5e8be8422a681d135140c4794c2410d90619471d6250"
         },
         "validated_cost": 48251.30012688958,
-        "validated_num_routes": 5
+        "validated_num_routes": 5,
+        "optimality": {
+            "status": "solver-reported-optimal",
+            "target_profile": "td-binary64-exact-v1",
+            "solver": "Kayros 2.0.0.dev0 cb9cdb3bd9fac24aac57f887d79b4b55bdf42a01 (highs)",
+            "campaign": "s147 Duration time_limit_s=14400 memory_limit_mib=8000 backward_bound=0 mamut=0.13.0",
+            "evidence": {
+                "path": "evidence/9d18b8b8a86cc9391faee6e250ebe5bc34d31dca833a113696e04f112a1d48b3/9750c557e3b18b926cbf15a89408c1ca2350a18dc2c44c5745ef849991adcdd6.json",
+                "sha256": "c3352a648572352f5766fc3ba2539fde4bb5d75307f2740d3847dac10209492a",
+                "scope": "file"
+            }
+        }
     },
     "objective_function": "Duration"
 }

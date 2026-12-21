@@ -2,6 +2,12 @@
 
 All notable changes to the Dabia2013 family are recorded here, the most recent first. The entry "2026-11: family repository" records the creation of this repository. The sections after it hold the changelogs that the 2 variants had in the main MAMUT-routing repository. They keep every entry, fact, date, count and commit reference, with the wording edited for style and the headings moved 2 levels down.
 
+## 2026-12-21. Duration optimality proofs
+
+Kayros 2.0.0.dev0 (revision `cb9cdb3`) supplied optimality proofs for 152 Duration records in edition r1 under `td-binary64-exact-v1`. The standalone verifier checked every selected ledger. The 151 records with equal exact cost retain their routes and attribution. A strict decrease in the authoritative fraction changed 1 record. These differences are below 1e-12 benchmark time units.
+
+Each record links to a family-relative receipt through `metadata.optimality.evidence`. Verify its SHA-256 digest, download the [ledger archive](https://github.com/ANR-MAMUT/MAMUT-routing-Dabia2013/releases/tag/kayros-2.0.0-proofs) from `archive.url` and check `archive.sha256`. Extract `member`, check its digest against `proof_sha256` and run `kayros_ledger_verify` on that file. The receipt gives both witness digests when the stored and replayed routes differ.
+
 ## 2026-12-09. Improved n=100 Duration records
 
 - Florian Rascoussier improved the total route duration of TDVRPTW R112 from 17,661.248 to 17,642.256 on 10 routes and RC108 from 19,175.261 to 19,174.578 on 11 routes. Both are feasible incumbents from time-limited runs of [Kayros 2.0.0.dev0](https://github.com/0nyr/kayros/commit/0b623727fcd35078e89f6d819735eb4e432352c3). No optimality claim is made.
